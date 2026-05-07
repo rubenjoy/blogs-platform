@@ -1,0 +1,13 @@
+{
+  "name": "bfi-prep-intvw",
+  "version": "1.0.0",
+  "description": "This is a full-stack blogging platform built with the MERN (MongoDB, Express.js, React.js, Node.js) tech stack. The platform enables users to discover, read, create, edit, and manage blog posts. It features user authentication, post management with categories and tags, and a modern, responsive user interface. The backend provides a RESTful API for all blog operations, while the frontend offers an intuitive interface for content creation and consumption.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

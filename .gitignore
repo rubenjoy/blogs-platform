@@ -1,0 +1,98 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Build outputs
+dist/
+build/
+www/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.local
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Test / Coverage
+coverage/
+*.lcov
+
+# TypeScript
+*.tsbuildinfo
+
+# Yarn v2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+.pnp.js
+
+# React / frontend
+.env.production
+/.next
+.next/
+/out/
+/public/static
+.cache/
+storybook-static/
+
+# Tailwind / PostCSS caches
+.cache/
+.stylelintcache
+
+# IDE-specific for JetBrains/WebStorm
+.idea/
+
+# Misc
+coverage/
+tmp/
+temp/
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+**/docker-compose.override.yml
+**/docker-compose.*.yml
+
+# MongoDB DB files (if used locally)
+data/
+dump/
+
+# VSCode settings (if committed user settings not wanted)
+.vscode/*
+
+# Lockfiles (if you prefer to ignore specific package manager)
+# Uncomment the ones you want to ignore, or keep as-is to ignore package-lock.json above
+# pnpm-lock.yaml
+# yarn.lock
+# package-lock.json
+
+**/*~
