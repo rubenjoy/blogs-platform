@@ -2,6 +2,7 @@ import {
   isRouteErrorResponse,
   Links,
   Meta,
+  NavLink,
   Outlet,
   Scripts,
   ScrollRestoration,
@@ -33,6 +34,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
+        <nav className="p-4 border-b flex gap-4">
+          <NavLink to="/" className={({ isActive }) => isActive ? "font-bold" : "text-gray-600 hover:text-black"}>Home</NavLink>
+          <NavLink to="/posts" end className={({ isActive }) => isActive ? "font-bold" : "text-gray-600 hover:text-black"}>Posts</NavLink>
+          <NavLink to="/posts/new" className={({ isActive }) => isActive ? "font-bold" : "text-gray-600 hover:text-black"}>New Post</NavLink>
+        </nav>
         {children}
         <ScrollRestoration />
         <Scripts />
