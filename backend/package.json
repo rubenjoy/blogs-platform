@@ -4,9 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-      "dev": "nodemon --watch src --exec node src/index.js",
-      "shell": "NODE_OPTIONS='-r dotenv/config' node",
-      "start": "node src/index.js"
+    "dev": "nodemon --watch src --exec node src/index.js",
+    "shell": "NODE_OPTIONS='-r dotenv/config' node",
+    "start": "node src/index.js",
+    "lint": "eslint \"src/**/*.js\"",
+    "lint:fix": "eslint \"src/**/*.js\" --fix"
   },
   "keywords": [],
   "author": "",
@@ -19,7 +21,11 @@
     "mongoose": "^9.6.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "eslint": "^10.3.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-node": "^11.1.0",
+    "globals": "^17.6.0",
     "nodemon": "^3.1.14"
   }
 }
